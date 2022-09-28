@@ -1,4 +1,5 @@
-NodeJS has been one of the biggest game-changer since its release. Javascript was always a client-side language until node.js. Common server-side languages include PHP, Python, Perl, Ruby, and several more. Node enables you to use the Javascript server side. This now means you can have consistent language on both ends which could not be done prior to Node.
+What is NodeJS:
+              NodeJS has been one of the biggest game-changer since its release. Javascript was always a client-side language until node.js. Common server-side languages include PHP, Python, Perl, Ruby, and several more. Node enables you to use the Javascript server side. This now means you can have consistent language on both ends which could not be done prior to Node.
 
 NodeJS is a Server-side JavaScript runtime environment built on Google’s Chrome V8 JavaScript engine. It compiles the JavaScript code into the native machine code and provides higher efficiency for the application. It’s a cross-platform runtime environment that provides an event-driven, non-blocking input-output system. This feature makes it the best suitable for building fast, highly reliable, and scalable network or web applications as well as data-intensive real-time applications.
 
