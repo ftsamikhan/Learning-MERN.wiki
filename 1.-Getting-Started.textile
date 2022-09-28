@@ -1,5 +1,0 @@
-Hey developers,
-
-In this series of blogs, I will write about important topics in Express.js, MongoDB, and Node.js. So, I hope you will enjoy this series of blogs. I will try to keep this series of blogs up-to-date. And I will also write code example and explanation for each blog, and provide the github link for each blog.
-
-So, let's start with the first blog. I will start with the introduction to NodeJS.
